@@ -1,12 +1,10 @@
-# Dependencies
+# Perl
 
-## Perl
-
-### Windows
+## Windows
 * Strawberry Perl: http://strawberryperl.com/
 * Padre (optional): http://padre.perlide.org/
 
-### Packages
+## Packages
 
 * Text::CSV
 * Text::Levenshtein
@@ -16,9 +14,9 @@
 * JSON
 * WWW::JSON
 
-## Database
+# Database
 
-### Windows
+## Windows
 * MySQL Community Server and MySQL Workbench (optional)
 
 Source: http://dev.mysql.com/downloads/
